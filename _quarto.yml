@@ -1,5 +1,7 @@
 project:
   type: website
+  render:
+    - "*.qmd"
   resources:
     - Jackson_CV.pdf
     - CNAME

@@ -1,0 +1,4 @@
+- source: project
+  netlify:
+    - id: a857da97-88b3-4e7c-9ce0-3e4b95ba033f
+      url: https://ubiquitous-taiyaki-12d2d6.netlify.app
