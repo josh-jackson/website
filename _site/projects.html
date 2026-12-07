@@ -157,22 +157,22 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="big-questions-we-are-grappling-with-recently" class="level2">
-<h2 class="anchored" data-anchor-id="big-questions-we-are-grappling-with-recently">Big Questions we are grappling with recently</h2>
+<section id="big-questions-we-are-currently-grappling-with" class="level2">
+<h2 class="anchored" data-anchor-id="big-questions-we-are-currently-grappling-with">Big questions we are currently grappling with</h2>
 <ul>
-<li><em>How best can we measure what is unique to you i.e., idiographic personality?</em> One way we are looking at this is by validating a Gaussian Process IRT model for intensive longitudinal data. Ask Muchen for more details.</li>
+<li><em>How can we best measure what is unique to you (i.e., idiographic personality)?</em> One way we are approaching this is by validating a Gaussian process IRT model for intensive longitudinal data. Ask Muchen for more details.</li>
 </ul>
-<p>Chen, Y., Xi, M., Jackson, J. J., Montgomery, J., &amp; Garnett, R., (2024). Idiographic Personality Gaussian Process for Psychological Measurement. NeurIPS</p>
+<p>*Chen, Y., *Xi, M., <strong>Jackson, J. J.</strong>, Montgomery, J., &amp; Garnett, R. (2024). Idiographic personality Gaussian process for psychological assessment. <em>Advances in Neural Information Processing Systems (NeurIPS), 37</em>, 54670–54691. https://doi.org/10.52202/079017-1732</p>
 <ul>
 <li><em>How variable is cognition in everyday life?</em> Fluctuations in cognition are linked to numerous outcomes above and beyond average levels of cognition. We are investigating why these fluctuations occur.</li>
 </ul>
-<p>Aschenbrenner, A. J., &amp; Jackson, J. J. (in press). A diffusion model account of cognitive variability in healthy aging and very mild Alzheimer disease. Experimental Aging Research</p>
+<p>*Aschenbrenner, A. J., &amp; <strong>Jackson, J. J.</strong> (2025). A diffusion model account of cognitive variability in healthy aging and mild cognitive impairment. <em>Experimental Aging Research, 51</em>(3), 285–302. https://doi.org/10.1080/0361073X.2024.2409588</p>
 <ul>
 <li><em>Does personality change in response to different situations?</em> We have a number of studies examining how situations influence or constrain the expression of personality.</li>
 </ul>
-<p>Xi, M., &amp; Jackson, J. J (in press). Behavioral Variability as a Function of People, Situation, and Their Interaction. Journal of Personality and Social Psychology https://doi.org/10.31234/osf.io/v4dfh</p>
+<p>*Xi, M., &amp; <strong>Jackson, J. J.</strong> (2025). Behavioral variability as a function of people, situations, and their interaction. <em>Journal of Personality and Social Psychology, 129</em>(6), 1163–1184. https://doi.org/10.1037/pspp0000563</p>
 <ul>
-<li><em>How consistent are environments across the lifespan?</em> We know that personality is consistent, but how consistent is our everyday surroundings?</li>
+<li><em>How consistent are environments across the lifespan?</em> We know that personality is consistent, but how consistent are our everyday surroundings?</li>
 </ul>
 
 
@@ -252,7 +252,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/ubiquitous-taiyaki-12d2d6\.netlify\.app");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

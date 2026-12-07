@@ -159,30 +159,30 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="changes-in-personality-predict-life-outcomes" class="level4">
 <h4 class="anchored" data-anchor-id="changes-in-personality-predict-life-outcomes">Changes in personality predict life outcomes</h4>
-<p>Personality traits change over time, and these changes are related to subsequent life outcomes. Change associations suggest more short-term and proximal processes are responsible compared to cumulative processes. However, effect sizes are smaller than trait levels, underscoring that cumulative processes of trait levels are mostly responsible for personality’s association with life outcomes.</p>
+<p>Personality traits change over time, and these changes are related to subsequent life outcomes. The associations with change point to short-term, proximal processes rather than cumulative ones. However, these effects are smaller than those of trait levels, underscoring that cumulative processes tied to trait levels account for most of personality’s association with life outcomes.</p>
 <ul>
-<li>Wright, A. J., &amp; Jackson, J. J. (2023). Do changes in personality predict life outcomes? Journal of Personality and Social Psychology. Advance online publication. https://doi.org/10.1037/pspp0000472</li>
+<li>*Wright, A. J., &amp; <strong>Jackson, J. J.</strong> (2023). Do changes in personality predict life outcomes? <em>Journal of Personality and Social Psychology, 125</em>(6), 1495–1518. https://doi.org/10.1037/pspp0000472</li>
 </ul>
 </section>
-<section id="goals-of-your-partner-influence-your-life-outcome" class="level4">
-<h4 class="anchored" data-anchor-id="goals-of-your-partner-influence-your-life-outcome">Goals of your partner influence your life outcome</h4>
-<p>Relationships often involve trade offs between the wants and wishes of the dyad. These trade offs can be seen when one spouses career comes before the other, resulting in fewer career advancements for the other spouse. We find evidence that life goals are associated with both one’s career and health outcomes and one’s partner’s health and career outcomes.</p>
+<section id="your-partners-goals-influence-your-life-outcomes" class="level4">
+<h4 class="anchored" data-anchor-id="your-partners-goals-influence-your-life-outcomes">Your partner’s goals influence your life outcomes</h4>
+<p>Relationships often involve trade-offs between the wants and wishes of each partner. These trade-offs can be seen when one spouse’s career comes before the other’s, resulting in fewer career advancements for the other spouse. We find that life goals are associated with both one’s own career and health outcomes and those of one’s partner.</p>
 <ul>
-<li>*Wright, A. J., #Litwin, A., &amp; Jackson, J. J. (in press) Compensatory couple effects: How a spouse’s life goals impact one’s own career and health outcomes Journal of Research in Personality</li>
+<li>*Wright, A. J., **Litwin, A., &amp; <strong>Jackson, J. J.</strong> (2023). Compensatory couple effects: How a spouse’s life goals impact one’s own career and health outcomes. <em>Journal of Research in Personality, 103</em>, 104350.</li>
 </ul>
 </section>
 <section id="people-differ-in-how-consistent-they-are-over-long-time-spans" class="level4">
 <h4 class="anchored" data-anchor-id="people-differ-in-how-consistent-they-are-over-long-time-spans">People differ in how consistent they are over long time spans</h4>
-<p>Personality is largely consistent over decades, though change is possible. However, this is usually discussed at the aggregate level. We find evidence that some people are highly consistent whereas others are less consistent. These individual differences in consistency were assessed over multiple waves, suggesting that the reasons people were inconsistent or consistent weren’t entirely environmental but rather are a component of the individual.</p>
+<p>Personality is largely consistent over decades, though change is possible. However, this is usually discussed at the aggregate level. We find evidence that some people are highly consistent, whereas others are less consistent. These individual differences in consistency were assessed over multiple waves, suggesting that the reasons people were consistent or inconsistent were not entirely environmental but instead reflect a characteristic of the individual.</p>
 <ul>
-<li>*Wright, A. J., &amp; Jackson, J. J. (in press). Are people consistently consistent in their personality? A longitudinal, person-centered test. Journal of Personality and Social Psychology. https://psyarxiv.com/8vt3j/</li>
+<li>*Wright, A. J., &amp; <strong>Jackson, J. J.</strong> (2023). Are some people more consistent? Examining the stability and underlying processes of personality profile consistency. <em>Journal of Personality and Social Psychology, 124</em>(6), 1314.</li>
 </ul>
 </section>
 <section id="antecedents-of-behavior-differ-across-people" class="level4">
 <h4 class="anchored" data-anchor-id="antecedents-of-behavior-differ-across-people">Antecedents of behavior differ across people</h4>
-<p>The reasons why someone feels lonely or procrastinates was found to vary extensively across people. Differences in the antecdendents to behavior suggest that some people are more situationally influenced, others time, whereas others are more influenced by their personality. Findings suggest we need to understand people at an individual, idiographic level rather than treating personality processes as homogenous.</p>
+<p>The reasons someone feels lonely or procrastinates vary extensively across people. Differences in the antecedents of behavior suggest that some people are more influenced by situations, others by time, and others by their personality. These findings suggest we need to understand people at an individual, idiographic level rather than treating personality processes as homogeneous.</p>
 <ul>
-<li>*Beck, E. D., &amp; Jackson, J. J. (in press). Personalized Behavior Prediction: An Idiographic Person-Situation Test. Psychological Science. https://doi.org/10.31234/osf.io/syhw5</li>
+<li>*Beck, E. D., &amp; <strong>Jackson, J. J.</strong> (2022). Personalized prediction of behaviors and experiences: An idiographic person–situation test. <em>Psychological Science, 33</em>(10), 1767–1782. https://doi.org/10.1177/09567976221093307</li>
 </ul>
 
 
@@ -262,7 +262,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/ubiquitous-taiyaki-12d2d6\.netlify\.app");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

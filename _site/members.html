@@ -162,23 +162,23 @@ ul.task-list li input[type="checkbox"] {
 <p>Josh Jackson</p>
 </section>
 <section id="current-graduate-students" class="level4">
-<h4 class="anchored" data-anchor-id="current-graduate-students">Current Graduate Students:</h4>
+<h4 class="anchored" data-anchor-id="current-graduate-students">Current Graduate Students</h4>
 <p>Derek Simon</p>
 <p>Damon Ladd-Thomas</p>
 <p>Samuel Liu</p>
 </section>
 <section id="former-graduate-students-and-postdocs" class="level4">
-<h4 class="anchored" data-anchor-id="former-graduate-students-and-postdocs">Former graduate students and postdocs:</h4>
-<p>Andrew Aschenbrenner: Assistant Professor at University of Kansas</p>
-<p>Emorie Beck: Assistant Professor at UC-Davis.</p>
-<p>Kathryn Bollich: Associate Professor at Seattle University.</p>
-<p>Felix Cheung: Assistant Professor at University of Toronto.</p>
-<p>Kelci Harris: Assistant Professor at University of Victoria.</p>
-<p>Anissa Mike: Data Scientist at When I Work.</p>
-<p>Leah Schultz: Assistant Professor at StLCC.</p>
-<p>Brittany Solomon: Assistant Professor at the University of Notre Dame.</p>
-<p>Sara Weston: Associate Professor at University of Oregon</p>
-<p>Amanda “Aj” Wright: Assistant Professor at Texas A&amp;M</p>
+<h4 class="anchored" data-anchor-id="former-graduate-students-and-postdocs">Former Graduate Students and Postdocs</h4>
+<p>Andrew Aschenbrenner: Assistant Professor at the University of Kansas</p>
+<p>Emorie Beck: Assistant Professor at UC Davis</p>
+<p>Kathryn Bollich: Associate Professor at Seattle University</p>
+<p>Felix Cheung: Assistant Professor at the University of Toronto</p>
+<p>Kelci Harris: Assistant Professor at the University of Victoria</p>
+<p>Anissa Mike: Data Scientist at When I Work</p>
+<p>Leah Schultz: Assistant Professor at St.&nbsp;Louis Community College</p>
+<p>Brittany Solomon: Assistant Professor at the University of Notre Dame</p>
+<p>Sara Weston: Associate Professor at the University of Oregon</p>
+<p>Amanda “AJ” Wright: Assistant Professor at Texas A&amp;M University</p>
 <p>Muchen Xi: Postdoc at Rice University</p>
 
 
@@ -258,7 +258,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/ubiquitous-taiyaki-12d2d6\.netlify\.app");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

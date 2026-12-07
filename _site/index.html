@@ -144,13 +144,13 @@ ul.task-list li input[type="checkbox"] {
 <section id="the-personality-measurement-and-development-lab" class="level1">
 <h1>The Personality Measurement and Development Lab</h1>
 <p>Josh Jackson is the Rosenzweig Professor in Personality Science at Washington University in St.&nbsp;Louis and directs the Personality Measurement and Development Lab.</p>
-<p>The lab investigates how people differ from one another, otherwise known as “individual differences” or “personality”. Personality can be thought of as the relatively consistent thoughts, feelings, behaviors that make a person unique.</p>
-<p>Everyone has a personality, and they bring it with them all day every day, shaping their world. The lab is guided by addressing the following three broad questions:</p>
+<p>The lab investigates how people differ from one another, otherwise known as “individual differences” or “personality.” Personality can be thought of as the relatively consistent thoughts, feelings, and behaviors that make a person unique.</p>
+<p>Everyone has a personality, and they bring it with them all day, every day, shaping their world. The lab’s work is guided by three broad questions:</p>
 <p>1. What is the optimal way to measure personality?</p>
 <p>2. How consistent or malleable is personality?</p>
 <p>3. What are the processes by which personality influences important life outcomes?</p>
-<p>Please see <a href="./findings.html">Recent Findings</a> and <a href="./projects.html">Current Projects</a> pages for more information about the lab.</p>
-<p>For the most up to date publications, please see <a href="https://scholar.google.com/citations?user=YdkoYF8AAAAJ&amp;hl=en">Josh’s Google Scholar page</a></p>
+<p>Please see the <a href="./findings.html">Recent Findings</a> and <a href="./projects.html">Current Projects</a> pages for more information about the lab.</p>
+<p>For the most up-to-date list of publications, please see <a href="https://scholar.google.com/citations?user=YdkoYF8AAAAJ&amp;hl=en">Josh’s Google Scholar page</a>.</p>
 
 
 </section>
@@ -229,7 +229,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/ubiquitous-taiyaki-12d2d6\.netlify\.app");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

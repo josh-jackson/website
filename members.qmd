@@ -7,7 +7,7 @@ title: "Members"
 
 Josh Jackson
 
-#### Current Graduate Students:
+#### Current Graduate Students
 
 Derek Simon
 
@@ -15,26 +15,26 @@ Damon Ladd-Thomas
 
 Samuel Liu
 
-#### Former graduate students and postdocs:
+#### Former Graduate Students and Postdocs
 
-Andrew Aschenbrenner: Assistant Professor at University of Kansas
+Andrew Aschenbrenner: Assistant Professor at the University of Kansas
 
-Emorie Beck: Assistant Professor at UC-Davis. 
+Emorie Beck: Assistant Professor at UC Davis
 
-Kathryn Bollich: Associate Professor at Seattle University. 
+Kathryn Bollich: Associate Professor at Seattle University
 
-Felix Cheung: Assistant Professor at University of Toronto. 
+Felix Cheung: Assistant Professor at the University of Toronto
 
-Kelci Harris: Assistant Professor at University of Victoria. 
+Kelci Harris: Assistant Professor at the University of Victoria
 
-Anissa Mike: Data Scientist at When I Work. 
+Anissa Mike: Data Scientist at When I Work
 
-Leah Schultz: Assistant Professor at StLCC. 
+Leah Schultz: Assistant Professor at St. Louis Community College
 
-Brittany Solomon: Assistant Professor at the University of Notre Dame. 
+Brittany Solomon: Assistant Professor at the University of Notre Dame
 
-Sara Weston: Associate Professor at University of Oregon
+Sara Weston: Associate Professor at the University of Oregon
 
-Amanda "Aj" Wright: Assistant Professor at Texas A&M 
+Amanda "AJ" Wright: Assistant Professor at Texas A&M University
 
 Muchen Xi: Postdoc at Rice University
