@@ -1,1 +1,24 @@
 /* css styles */
+
+/* Navbar: keep the site name whole and pack the page links closer together */
+.navbar .navbar-brand-container {
+  max-width: none !important;
+  flex-shrink: 0;
+}
+.navbar .navbar-brand,
+.navbar .navbar-title {
+  overflow: visible !important;
+  text-overflow: clip !important;
+  white-space: nowrap;
+}
+.navbar .navbar-nav .nav-link {
+  padding-left: 0.45rem !important;
+  padding-right: 0.45rem !important;
+  letter-spacing: 0.5px;
+}
+.navbar .navbar-nav .menu-text {
+  white-space: nowrap;
+}
+.navbar .navbar-nav .nav-item {
+  margin-right: 0.4rem !important;
+}
