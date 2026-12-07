@@ -30,7 +30,7 @@ title: "Publications"
 
 128\. Maybrier, H. R., **Jackson, J. J.**, Toedebusch, C. D., Lucey, B. P., & Head, D. (2025). Influence of sleep and cardiovascular health on cognitive trajectories in older adults. *Neurobiology of Aging*. https://doi.org/10.1016/j.neurobiolaging.2025.04.008
 
-127\. \*Beck, E. D., \*Cheung, F., Thapa, S., & **Jackson, J. J.** (*2025*). Towards personalized happiness: An idiographic approach to change in satisfaction. *Nature Human Behaviour*. 1-14.
+127\. \*Beck, E. D., \*Cheung, F., Thapa, S., & **Jackson, J. J.** (*2025*). Towards a personalized happiness approach to capturing change in satisfaction. *Nature Human Behaviour*. https://doi.org/10.1038/s41562-025-02171-z
 
 126\. Nielsen, A.N., Triplett, R.L., Bernardez, L.M., Tooley, U.A., Herzberg, M.P., Lean, R.E., Kaplan, S., Meyer, D., Kenley, J.K., Alexopoulos, D., Losielle, D., Latham, A., Smyser, T.A., Agrawal, A., Shimony, J.S., **Jackson, J. J.**, Miller, J.P., Raichle, M.E., Warner, B.B., Rogers, C.E., Sylvester, C.M., Barch, D.M., Luby, J.L., Smyser, C.D. (*2024*). Prenatal social disadvantage is associated with alterations in functional networks at birth *Proceedings of the National Academy of Sciences. 121(50), e2405448121.*
 
