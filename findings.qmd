@@ -3,30 +3,31 @@ title: "Recent Findings"
 ---
 
 
-#### Changes in personality predict life outcomes
-Personality traits change over time, and these changes are related to subsequent life outcomes. The associations with change point to short-term, proximal processes rather than cumulative ones. However, these effects are smaller than those of trait levels, underscoring that cumulative processes tied to trait levels account for most of personality's association with life outcomes.
+#### Early disadvantage makes brain growth less predictable
+We followed infants from birth to ages 2–3 and measured how much each region of the cortex expanded. Children born into more social disadvantage had smaller overall brain surface area, volume and folding. Disadvantage barely changed how much a region grew on average, but it made that growth more variable: regions in more disadvantaged children strayed further from their expected growth. More advantaged children followed a more typical pattern. Supportive environments after birth were linked to more cortical expansion.
 
-- \*Wright, A. J., & **Jackson, J. J.** (2023). Do changes in personality predict life outcomes? *Journal of Personality and Social Psychology, 125*(6), 1495–1518. https://doi.org/10.1037/pspp0000472
-
-
-
-#### Your partner's goals influence your life outcomes
-Relationships often involve trade-offs between the wants and wishes of each partner. These trade-offs can be seen when one spouse's career comes before the other's, resulting in fewer career advancements for the other spouse. We find that life goals are associated with both one's own career and health outcomes and those of one's partner.
-
-- \*Wright, A. J., \*\*Litwin, A., & **Jackson, J. J.** (2023). Compensatory couple effects: How a spouse's life goals impact one's own career and health outcomes. *Journal of Research in Personality, 103*, 104350.
+- \*Gorham, L., Latham, A., **Jackson, J. J.**, et al. (in press). Associations between prenatal social disadvantage, postnatal environmental supports, and early structural brain development. *Neuron*.
 
 
+#### Cognition varies from day to day, and some tests capture that better than others
+How sharp we are changes from day to day. We tested more than 200 people on nine cognitive tasks every day for 100 days. Every task showed real day-to-day ups and downs. Memory and processing-speed tasks moved together, suggesting some domain-specific variability. Working-memory tasks did not, suggesting their fluctuations mostly reflect momentary or task-specific influences. The results help identify which tests are best suited for measuring cognition in daily life.
+
+- \*Aschenbrenner, A. J., & **Jackson, J. J.** (2026). The construct validity of daily cognitive variability. *Psychology and Aging, 41*(2), 205–216. https://doi.org/10.1037/pag0000932
 
 
-#### People differ in how consistent they are over long time spans
-Personality is largely consistent over decades, though change is possible. However, this is usually discussed at the aggregate level. We find evidence that some people are highly consistent, whereas others are less consistent. These individual differences in consistency were assessed over multiple waves, suggesting that the reasons people were consistent or inconsistent were not entirely environmental but instead reflect a characteristic of the individual.
+#### Situations can make us more consistent or less consistent
+Personality research has usually treated variability within a situation as noise. Using intensive longitudinal data and a new person-in-situation model, we found that how variable people's behavior is depends on both the person and the situation. Contrary to the idea that strong situations simply constrain behavior, situations pushed people in both directions, making them more variable or more consistent. Personality traits shaped how much situations mattered.
 
-- \*Wright, A. J., & **Jackson, J. J.** (2023). Are some people more consistent? Examining the stability and underlying processes of personality profile consistency. *Journal of Personality and Social Psychology, 124*(6), 1314.
-
-
+- \*Xi, M., & **Jackson, J. J.** (2025). Behavioral variability as a function of people, situations, and their interaction. *Journal of Personality and Social Psychology, 129*(6), 1163–1184. https://doi.org/10.1037/pspp0000563
 
 
-#### Antecedents of behavior differ across people
-The reasons someone feels lonely or procrastinates vary extensively across people. Differences in the antecedents of behavior suggest that some people are more influenced by situations, others by time, and others by their personality. These findings suggest we need to understand people at an individual, idiographic level rather than treating personality processes as homogeneous.
+#### What makes one person happy differs from what makes another happy
+A leading theory holds that life satisfaction and satisfaction with specific domains like work and relationships shape each other in both directions. Tracking nearly 60,000 people in five countries for up to 30 years, we found that only about 4–6% of individuals actually show this two-way pattern; most show one-way links. Population-level models captured individuals poorly, which points to a personalized approach to happiness.
 
-- \*Beck, E. D., & **Jackson, J. J.** (2022). Personalized prediction of behaviors and experiences: An idiographic person–situation test. *Psychological Science, 33*(10), 1767–1782. https://doi.org/10.1177/09567976221093307
+- \*Beck, E. D., \*Cheung, F., Thapa, S., & **Jackson, J. J.** (2025). Towards a personalized happiness approach to capturing change in satisfaction. *Nature Human Behaviour*. https://doi.org/10.1038/s41562-025-02171-z
+
+
+#### Personality can change, but usually gradually and modestly
+Personality is fairly stable across life, but it can change, and many people want to change theirs. In this review we lay out four mechanisms thought to drive lasting change: preconditions (wanting and being able to change), triggers, reinforcers, and integrators that make new behavior habitual. We also review the forces that keep personality stable. Change is most likely to happen gradually over long periods. Abrupt, large shifts are possible when someone deliberately works at it or through biological routes. Even then, change tends to be modest. A completely different personality is hard to cultivate, but small changes are within reach.
+
+- **Jackson, J. J.**, & \*Wright, A. J. (2024). The process and mechanisms of personality change. *Nature Reviews Psychology, 3*(5), 305–318. https://doi.org/10.1038/s44159-024-00295-z
