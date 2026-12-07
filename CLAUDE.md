@@ -24,7 +24,7 @@ The source of truth is `CV.md` in the PI's Obsidian vault:
 3. Commit (including `_site/`) and `git push origin main`.
 
 ## Deploying
-Pushing to GitHub only deploys if Netlify is linked to this repo (Netlify site settings → Build & deploy → Link repository: no build command, publish directory `_site`). If it isn't linked yet, the PI deploys by hand: drag `_site/` onto the site's Deploys page at app.netlify.com, or run `quarto publish netlify` (needs his Netlify login). `_publish.yml` already points that command at the right Netlify site (its default name is ubiquitous-taiyaki-12d2d6.netlify.app, which is the same site as pmadlab.com). Keep that file. After deploying, check the change on https://pmadlab.com. For example, `curl -sI https://pmadlab.com/Jackson_CV.pdf` should return 200.
+Pushing to GitHub only deploys if Netlify is linked to this repo (Netlify site settings → Build & deploy → Link repository: no build command, publish directory `_site`). If it isn't linked yet, the PI deploys by hand: drag `_site/` onto the site's Deploys page at app.netlify.com, or run `quarto publish netlify --no-prompt` (Quarto has his Netlify login stored on his Mac, so Claude can run this too; without `--no-prompt` it stops at an interactive "Publish update to:" question). `_publish.yml` already points that command at the right Netlify site (its default name is ubiquitous-taiyaki-12d2d6.netlify.app, which is the same site as pmadlab.com). Keep that file. After deploying, check the change on https://pmadlab.com. For example, `curl -sI https://pmadlab.com/Jackson_CV.pdf` should return 200.
 
 The domain was bought at GoDaddy; DNS is on Netlify (nsone name servers). Don't change DNS. `pmdlab.wustl.edu` does NOT point here (WashU marketing would have to approve it).
 
