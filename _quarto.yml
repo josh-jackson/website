@@ -1,5 +1,8 @@
 project:
   type: website
+  resources:
+    - Jackson_CV.pdf
+    - CNAME
 
 website:
   title: "Josh Jackson"
@@ -15,6 +18,8 @@ website:
         text: Current Projects
       - href: members.qmd
         text: Members
+      - href: Jackson_CV.pdf
+        text: CV
 
 format:
   html:
