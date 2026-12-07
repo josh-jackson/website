@@ -6,7 +6,7 @@ website:
 
 ## Big questions we are currently grappling with
 
--   *How can we best measure what is unique to you (i.e., idiographic personality)?* One way we are approaching this is by validating a Gaussian process IRT model for intensive longitudinal data. Ask Muchen for more details.
+-   *How can we best measure what is unique to you (i.e., idiographic personality)?* One way we are approaching this is by validating a Gaussian process IRT model for intensive longitudinal data.
 
 \*Chen, Y., \*Xi, M., **Jackson, J. J.**, Montgomery, J., & Garnett, R. (2024). Idiographic personality Gaussian process for psychological assessment. *Advances in Neural Information Processing Systems (NeurIPS), 37*, 54670–54691. https://doi.org/10.52202/079017-1732
 
