@@ -6,7 +6,7 @@ title: "Recent Findings"
 #### Early disadvantage makes brain growth less predictable
 We followed infants from birth to ages 2–3 and measured how much each region of the cortex expanded. Children born into more social disadvantage had smaller overall brain surface area, volume and folding. Disadvantage barely changed how much a region grew on average, but it made that growth more variable: regions in more disadvantaged children strayed further from their expected growth. More advantaged children followed a more typical pattern. Supportive environments after birth were linked to more cortical expansion.
 
-- \*Gorham, L., Latham, A., **Jackson, J. J.**, et al. (in press). Associations between prenatal social disadvantage, postnatal environmental supports, and early structural brain development. *Neuron*.
+- \*Gorham, L., Latham, A., **Jackson, J. J.**, et al. (2026). Associations between prenatal social disadvantage, postnatal environmental supports, and early structural brain development. *Neuron*. https://doi.org/10.1016/j.neuron.2026.11.006
 
 
 #### Cognition varies from day to day, and some tests capture that better than others

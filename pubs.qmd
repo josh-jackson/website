@@ -10,7 +10,7 @@ title: "Publications"
 
 138\. Dudey, T. A., **Jackson, J. J.**, Cooper, S. R., & Braver, T. S. (2026). Hierarchical Bayesian regression for experimental psychology: A case study of cognitive control. *Frontiers in Psychology, 17*, 1643463. https://doi.org/10.3389/fpsyg.2026.1643463
 
-137\. \*Gorham, L., Latham, A., **Jackson, J. J.**, Herzberg, M., Leverett, S., Tooley, U., et al. (2026). Associations between prenatal social disadvantage, postnatal environmental supports, and early structural brain development. *Neuron*.
+137\. \*Gorham, L., Latham, A., **Jackson, J. J.**, Herzberg, M., Leverett, S., Tooley, U., et al. (2026). Associations between prenatal social disadvantage, postnatal environmental supports, and early structural brain development. *Neuron*. https://doi.org/10.1016/j.neuron.2026.11.006
 
 136\. \*Aschenbrenner, A. J., \*Xi, M., \*Simon, D., & **Jackson, J. J.** (in press). Developing a psychological test battery to measure cognition in daily life. *Behavior Research Methods.*
 
