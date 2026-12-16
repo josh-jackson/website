@@ -8,7 +8,7 @@ title: "Publications"
 
 ## Journal Articles
 
-139\. \*Aschenbrenner, A. J., & **Jackson, J. J.** (in press). Unpacking cognitive variability: Using dynamic systems modeling to uncover new metrics of cognitive resilience in healthy aging and mild cognitive impairment. *Journal of Neurocognition.*
+139\. \*Aschenbrenner, A. J., & **Jackson, J. J.** (in press). Unpacking cognitive variability: Dynamic systems modeling to understand daily cognitive change in healthy aging and mild cognitive impairment. *Journal of Neuropsychology.*
 
 138\. Dudey, T. A., **Jackson, J. J.**, Cooper, S. R., & Braver, T. S. (2026). Hierarchical Bayesian regression for experimental psychology: A case study of cognitive control. *Frontiers in Psychology, 17*, 1643463. https://doi.org/10.3389/fpsyg.2026.1643463
 
