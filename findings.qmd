@@ -4,7 +4,7 @@ title: "Recent Findings"
 
 
 #### After an off day, some people bounce back faster than others
-Attention goes up and down from day to day. We tested younger adults, healthy older adults and older adults with cognitive impairment every day for three weeks, and separated how big the dips were from how quickly people recovered. Older adults with cognitive impairment varied more than healthy older adults mainly because they took longer to get back to their usual level, not because their dips were bigger. Among people with impairment, those who recovered faster also reported fewer everyday slips, like walking into a room and forgetting why. Quick recovery may be a sign of cognitive reserve, though that still needs testing.
+Attention goes up and down from day to day. We tested younger adults, healthy older adults and older adults with cognitive impairment every day for three weeks, and separated how big the dips were from how quickly people recovered. Older adults with cognitive impairment varied more than healthy older adults mainly because they took longer to get back to their usual level, not because their dips were bigger. Among people with impairment, those who recovered faster also reported fewer everyday slips, like going into a room to do one thing and ending up doing another. Quick recovery may be a sign of cognitive reserve, though that still needs testing.
 
 - \*Aschenbrenner, A. J., & **Jackson, J. J.** (2026). Unpacking cognitive variability: Dynamic systems modelling to understand daily cognitive change in healthy ageing and mild cognitive impairment. *Journal of Neuropsychology*. Advance online publication. https://doi.org/10.1111/jnp.70098
 
